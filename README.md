@@ -33,7 +33,7 @@ I build tools that help people decide when to intervene. Which sign-in deserves 
 <tr><td>
   <a href="https://github.com/Arunrajdamera/ai-agent-security-fix">
     <picture>
-      <source media="(max-width: 680px)" srcset="./assets/project-agent-mobile.svg">
+      <source media="(max-width: 960px)" srcset="./assets/project-agent-mobile.svg">
       <img src="./assets/project-agent.svg" width="100%" alt="AI Agent Security Dashboard · Python, JavaScript, pytest">
     </picture>
   </a>
@@ -50,7 +50,7 @@ I build tools that help people decide when to intervene. Which sign-in deserves 
 <tr><td>
   <a href="https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System">
     <picture>
-      <source media="(max-width: 680px)" srcset="./assets/project-login-mobile.svg">
+      <source media="(max-width: 960px)" srcset="./assets/project-login-mobile.svg">
       <img src="./assets/project-login.svg" width="100%" alt="Login Risk &amp; Intrusion Detection · Python, Flask, scikit-learn">
     </picture>
   </a>
@@ -67,7 +67,7 @@ I build tools that help people decide when to intervene. Which sign-in deserves 
 <tr><td>
   <a href="https://github.com/Arunrajdamera/automated-faculty-allocation-system">
     <picture>
-      <source media="(max-width: 680px)" srcset="./assets/project-faculty-mobile.svg">
+      <source media="(max-width: 960px)" srcset="./assets/project-faculty-mobile.svg">
       <img src="./assets/project-faculty.svg" width="100%" alt="Faculty Allocation Dashboard · React, TypeScript, FastAPI">
     </picture>
   </a>
@@ -84,7 +84,7 @@ I build tools that help people decide when to intervene. Which sign-in deserves 
 <tr><td>
   <a href="https://github.com/Arunrajdamera/greenpulse-ai-sustainability">
     <picture>
-      <source media="(max-width: 680px)" srcset="./assets/project-greenpulse-mobile.svg">
+      <source media="(max-width: 960px)" srcset="./assets/project-greenpulse-mobile.svg">
       <img src="./assets/project-greenpulse.svg" width="100%" alt="GreenPulse · React, FastAPI, SQLite">
     </picture>
   </a>
