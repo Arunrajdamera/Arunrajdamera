@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://dameraarunraj.vercel.app/"><img src="./assets/link-portfolio.svg" width="132" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/arunrajdamera20/"><img src="./assets/link-linkedin.svg" width="132" alt="LinkedIn"></a>
-  <a href="./Damera-Arunraj-Resume.pdf"><img src="./assets/link-resume.svg" width="132" alt="Résumé (PDF)"></a>
+  <a href="./Damera-Arunraj-Resume.pdf"><img src="./assets/link-resume.svg" width="132" alt="Resume (PDF)"></a>
   <a href="mailto:arunrajdamera20@gmail.com"><img src="./assets/link-email.svg" width="132" alt="Email"></a>
 </p>
 
