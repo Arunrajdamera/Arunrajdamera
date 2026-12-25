@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 26" width="1060" height="26" aria-hidden="true">
+  <defs>
+    <linearGradient id="signal">
+      <stop stop-color="#9c79ff"/><stop offset=".28" stop-color="#498fff"/><stop offset=".5" stop-color="#26dfda"/><stop offset=".72" stop-color="#498fff"/><stop offset="1" stop-color="#9c79ff"/>
+    </linearGradient>
+    <path id="traces" d="M9 13H160l8 -8H338l8 8H465l8 8H501l8 -8H516M544 13h7l8 8h28l8 -8H714l8 -8H892l8 8h151M210 13H322l8 8H403M657 21H730l8 -8H850"/>
+  </defs>
+  <g stroke="url(#signal)" fill="none" stroke-linejoin="round">
+    <use href="#traces" stroke-opacity=".11" stroke-width="7"/>
+    <use href="#traces" stroke-width="2"/>
+  </g>
+  <path fill="url(#signal)" fill-rule="evenodd" d="M0 13l6 -6 6 6 -6 6ZM1048 13l6 -6 6 6 -6 6ZM518 13l12 -12 12 12 -12 12ZM522 13l8 8 8 -8 -8 -8Z"/>
+  <circle cx="530" cy="13" r="3.5" fill="#36e5df"/>
+  <g fill="#479aff"><circle cx="210" cy="13" r="3"/><circle cx="403" cy="21" r="3"/><circle cx="657" cy="21" r="3"/><circle cx="850" cy="13" r="3"/></g>
+</svg>
