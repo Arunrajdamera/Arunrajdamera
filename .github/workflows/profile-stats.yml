@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/scripts/profile-stats.mjs'
+      - '.github/scripts/*.mjs'
       - '.github/workflows/profile-stats.yml'
       - 'README.md'
 
@@ -27,6 +27,8 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+      - name: Test streaks and graph calculations
+        run: node --test .github/scripts/contributions.test.mjs
       - name: Render public metrics and update the profile-stats branch
         run: node .github/scripts/profile-stats.mjs --publish
         env:

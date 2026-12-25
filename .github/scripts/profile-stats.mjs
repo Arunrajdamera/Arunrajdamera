@@ -1,4 +1,5 @@
-// Node 22+, no dependencies. Run from the repo root for a local preview in profile-stats/.
+// Node 22+. GH_TOKEN is needed to include the GitHub contribution calendar.
+import { calendar, activity } from './contributions.mjs';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -138,7 +139,7 @@ async function publish(files) {
   const next = await git('trees','POST',{base_tree:base,tree});
   if (base === next.sha) return console.log('Stats unchanged');
   const commit = await git('commits','POST',{
-    message:'Refresh public GitHub stats and language chart', tree:next.sha, parents:parent?[parent]:[]
+    message:'Refresh GitHub stats, streaks and contribution charts', tree:next.sha, parents:parent?[parent]:[]
   });
   if (parent) await git('refs/heads/' + branch, 'PATCH', {sha:commit.sha,force:false});
   else await git('refs','POST',{ref:'refs/heads/'+branch,sha:commit.sha});
@@ -149,8 +150,21 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const stats = await collect();
   console.log(JSON.stringify(stats));
   const files = { 'stats.svg':render(stats), 'stats-mobile.svg':render(stats,true) };
+  let failed = false;
+  if (process.env.GH_TOKEN || process.argv.includes('--publish')) {
+    try {
+      const days = await calendar(owner, request);
+      files['activity.svg'] = activity(days);
+      files['activity-mobile.svg'] = activity(days, true);
+    } catch (error) {
+      // The existing tree preserves both activity cards if GitHub is temporarily unavailable.
+      console.error('Calendar unavailable:', error.message);
+      failed = true;
+    }
+  }
   if (process.argv.includes('--publish')) {
     await publish(files);
+    if (failed) process.exitCode = 1;
   } else {
     await mkdir(branch, { recursive:true });
     for (const [name, content] of Object.entries(files)) await writeFile(branch + '/' + name, content);

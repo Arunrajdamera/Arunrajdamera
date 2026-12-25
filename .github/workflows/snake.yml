@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
 permissions:
   contents: write
 
@@ -11,6 +14,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Generate Snake
@@ -18,8 +22,30 @@ jobs:
         with:
           github_user_name: Arunrajdamera
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#986cff&color_dots=#142e48,#245293,#326dea,#11b8de,#53f3e0
+            dist/github-snake-dark.svg?color_snake=#c09aff&color_dots=#142c48,#284b99,#4184ff,#10c5e5,#53f5e1
+
+      - name: Frame the contribution calendar
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          for (const file of ['dist/github-snake.svg', 'dist/github-snake-dark.svg']) {
+            const svg = fs.readFileSync(file, 'utf8');
+            const [x,y,w,h] = svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
+            const height = h + 36;
+            const top = y - 36;
+            const header = `<rect x="${x+1}" y="${top+1}" width="${w-2}" height="${height-2}" rx="15" fill="#08192e" stroke="#234463" stroke-width="1.6"/>
+              <path d="M${x+21} ${top+15}l8 8-8 8m13-1h11" fill="none" stroke="#55ede0" stroke-width="3"/>
+              <text x="${x+57}" y="${top+30}" fill="#e2f5ff" font-size="20" font-family="Arial,Helvetica,sans-serif" font-weight="bold">Contribution trail</text>
+              <text x="${x+w-20}" y="${top+29}" text-anchor="end" fill="#a3c1df" font-size="17" font-family="monospace">12 months</text>
+              <path d="M${x+1} ${top+45}h${w-2}" stroke="#234463"/>`;
+            if (!svg.includes('</style>') || !svg.includes('--cs:#')) throw Error('Missing custom snake styling');
+            const framed = svg.replace(/viewBox="[^"]+"/, `viewBox="${x} ${top} ${w} ${height}"`)
+              .replace(/height="\d+"/, `height="${height}"`)
+              .replace('</style>', '@media(prefers-reduced-motion:reduce){.c,.s,.u{animation:none!important}}</style>'+header);
+            fs.writeFileSync(file,framed);
+          }
+          NODE
 
       - name: Push Snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
