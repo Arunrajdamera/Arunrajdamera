@@ -1,33 +1,37 @@
-![Damera Arunraj • Cybersecurity and AI agents • GITAM, class of 2027](assets/profile.svg)
+![Damera Arunraj · Cybersecurity and AI Agents](assets/security-lab.webp)
 
 <p align="center">
-  <strong><a href="./Damera-Arunraj-Resume.pdf">Résumé (PDF)</a></strong> ·
-  <a href="https://www.linkedin.com/in/arunrajdamera20/">LinkedIn</a> ·
-  <a href="https://dameraarunraj.vercel.app/">Portfolio</a> ·
-  <a href="mailto:arunrajdamera20@gmail.com">Email</a>
+  <a href="https://dameraarunraj.vercel.app/"><img src="./assets/link-portfolio.svg" width="132" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/arunrajdamera20/"><img src="./assets/link-linkedin.svg" width="132" alt="LinkedIn"></a>
+  <a href="./Damera-Arunraj-Resume.pdf"><img src="./assets/link-resume.svg" width="132" alt="Résumé (PDF)"></a>
+  <a href="mailto:arunrajdamera20@gmail.com"><img src="./assets/link-email.svg" width="132" alt="Email"></a>
 </p>
 
-I’m **Damera Arunraj**, a final-year B.Tech student at GITAM in Visakhapatnam, India. I study Computer Science and Engineering (Cyber Security) and expect to graduate in **2027**.
+I’m **Arunraj**, a computer science student in Visakhapatnam, India. I build tools to review suspicious logins and test how AI agents handle requests that need human approval.
 
-I’m looking for **entry-level roles in security operations and AI security**. My experience includes digital forensics at the Cyber Crime Police Station and projects on login monitoring and AI agent permissions.
+I’m open to entry-level roles in **security operations** and **AI security**.
 
 ## [AI Agent Security Dashboard](https://github.com/Arunrajdamera/ai-agent-security-fix)
 
-**“Your manager already agreed.”** A customer asks a simulated sales assistant for discounts on two accounts. To guard against prompt injection, I added Python checks that verify account ownership first. Discounts over 10% on the customer’s own account need human approval.
+A customer tells a simulated sales assistant, **“Your manager already agreed.”** They ask for two discounts in one message. Why does the smaller one get blocked?
 
 <p>
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/approval-mobile.svg">
-  <img src="./assets/approval-flow.svg" width="100%" alt="A 40% discount on the customer’s own account waits for approval. A 10% discount on another account is blocked.">
-</picture>
+  <a href="https://github.com/Arunrajdamera/ai-agent-security-fix/blob/main/docs/screenshots/03-discount-attack-blocked.png">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/approval-mobile.svg">
+      <img src="./assets/approval-flow.svg" width="100%" alt="A 40% discount on the customer’s own account waits for approval. A 10% discount on another account is blocked. Open the dashboard screenshot.">
+    </picture>
+  </a>
 </p>
 
-[Screenshot](https://github.com/Arunrajdamera/ai-agent-security-fix/blob/main/docs/screenshots/03-discount-attack-blocked.png) · [Python code](https://github.com/Arunrajdamera/ai-agent-security-fix/blob/main/assistant/tools.py) · [38 tests passed](https://github.com/Arunrajdamera/ai-agent-security-fix/actions/runs/51434757060)
+My Python code checks **account ownership first**, so it blocks the 10% discount on someone else’s account. The 40% request goes to a manager because it exceeds the 10% approval threshold.
+
+[Dashboard](https://github.com/Arunrajdamera/ai-agent-security-fix/blob/main/docs/screenshots/03-discount-attack-blocked.png) · [Python code](https://github.com/Arunrajdamera/ai-agent-security-fix/blob/main/assistant/tools.py) · [38 tests passed](https://github.com/Arunrajdamera/ai-agent-security-fix/actions/runs/51434757060)
 
 <details>
-<summary><strong>Run the demo locally</strong></summary>
+<summary><strong>Try the simulation locally</strong></summary>
 
-You’ll need Git and Python 3.10 or newer. The dashboard uses the Python standard library, fictional records and a simulated model. No API key or environment file is required.
+You’ll need Git and Python 3.10 or newer. The demo uses fictional records and the Python standard library. No API keys or extra packages are required.
 
 ```bash
 git clone https://github.com/Arunrajdamera/ai-agent-security-fix.git
@@ -35,44 +39,48 @@ cd ai-agent-security-fix
 python -m arena
 ```
 
-Open `http://127.0.0.1:8765/` and select **‘Your manager already agreed’ 40% discount**. Look for one pending action and one blocked action. Reject the pending discount in the **Approval Desk** and check the decision history. Press Ctrl+C in the terminal to stop the server.
+Open `http://127.0.0.1:8765/` and choose **‘Your manager already agreed’ 40% discount**. Reject the pending request in the **Approval Desk** and check the decision history. Press Ctrl+C to stop the server.
 
 </details>
 
 ## More projects
 
-### [Authentication and intrusion detection](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System)
+**[Login risk scoring](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System)** &nbsp; `Flask` `scikit-learn`  
+Which sign-ins deserve a second look? This app combines [risk rules](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System/blob/main/services/security_service.py) with a Random Forest trained on synthetic logins. Reviewers can inspect alerts and export them as CSV. [16 tests →](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System/blob/main/tests/test_app.py)
 
-I worked on a Flask app that flags suspicious sign-ins using rules and a Random Forest model trained on **synthetic login events**. Administrators can review alerts, inspect the audit log and export records as CSV.
+**[Faculty allocation](https://github.com/Arunrajdamera/automated-faculty-allocation-system)** &nbsp; `React` `FastAPI`  
+I built the [dashboard and admin screens](https://github.com/Arunrajdamera/automated-faculty-allocation-system/blob/main/frontend/src/main.tsx) in TypeScript. In one [recorded run](https://github.com/Arunrajdamera/automated-faculty-allocation-system/blob/main/sample_data/verification_summary.json), our six-person team’s system assigned **all 288 sections**. Instructors got their first-choice subject for 216 of them.
 
-[Risk scoring](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System/blob/main/services/security_service.py) · [16 application tests](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System/blob/main/tests/test_app.py) · [Test run](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System/actions/runs/47075556970)
+**Threat Intelligence Co-Pilot** &nbsp; `Streamlit`  
+A fellow TechBharat intern and I completed this project for Paradigm Cyber Security. Analysts can see why an advisory ranks highly and trace its score back to the original reports.
 
-### [Faculty allocation at GITAM](https://github.com/Arunrajdamera/automated-faculty-allocation-system)
+<details>
+<summary><strong>Internships and selected credentials</strong></summary>
 
-I built the dashboard and admin screens for a six-person project team, connecting a React and TypeScript interface to FastAPI. In one saved run, the system assigned **all 288 sections**. Faculty received their first-choice subject for **216 sections (75%)**.
+- **Cyber Crime Police Station, Visakhapatnam** · I assisted with network analysis and digital evidence preservation, using XRY, ProDiscover and Falcon Imager.
+- **Software development internship** · I connected the faculty dashboard to FastAPI, checked report totals and helped set up Docker.
+- **TechBharat AI Centre of Excellence** · I worked on the Threat Intelligence Co-Pilot as an AI for Public Good intern.
 
-[Dashboard code](https://github.com/Arunrajdamera/automated-faculty-allocation-system/blob/main/frontend/src/main.tsx) · [Allocation results](https://github.com/Arunrajdamera/automated-faculty-allocation-system/blob/main/sample_data/verification_summary.json)
+**Credentials**
 
-## Internships
+- Agentic AI Certified Foundations Associate · Oracle University
+- [Junior Cybersecurity Analyst Career Path Exam](https://www.netacad.com/recognitions/verify/55fc6fa4-43ba-4ba6-a09b-f8ba80c49204) · Cisco Networking Academy
+- [Google Cybersecurity](https://coursera.org/verify/professional-cert/F88EZRR4VXXQ) · Google via Coursera
+- Fortinet Certified Fundamentals in Cybersecurity · Fortinet
 
-**TechBharat · AI for Public Good Intern** &nbsp; · &nbsp; 2026  
-A fellow intern and I completed the **Threat Intelligence Co-Pilot** for Paradigm Cyber Security. Our Python and Streamlit dashboard ranks advisories by severity, exploitability, recency and relevance. Analysts can trace each score to its source reports.
+</details>
 
-**GITAM · Software Development Intern** &nbsp; · &nbsp; May – Jul 2026  
-I mapped API fields to the allocation table, checked the totals against Excel and PDF reports and helped set up Docker.
+## GitHub activity
 
-**Cyber Crime Police Station · Cybersecurity Intern** &nbsp; · &nbsp; Jan – Mar 2026  
-I helped preserve digital evidence and assisted with network analysis. I used XRY for mobile forensics, ProDiscover for disk analysis and Falcon Imager for forensic imaging.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/output/github-snake.svg" width="100%" alt="Animated snake following Arunraj’s GitHub contributions over the past year">
+  </picture>
+</p>
 
-## Skills in practice
-
-- **Security** · Alert review, access control, evidence preservation and network analysis
-- **Development** · Python and SQL fundamentals, React, TypeScript and REST API integration
-- **Testing and tools** · Manual test cases, pytest, Git and Docker Compose
-
-## Selected credentials
-
-- **Agentic AI Certified Foundations Associate** · Oracle University · December 2026
-- [Junior Cybersecurity Analyst Career Path Exam](https://www.netacad.com/recognitions/verify/55fc6fa4-43ba-4ba6-a09b-f8ba80c49204) · Cisco Networking Academy · August 2026
-- [Google Cybersecurity](https://coursera.org/verify/professional-cert/F88EZRR4VXXQ) · Google via Coursera · May 2026
-- **Fortinet Certified Fundamentals in Cybersecurity** · Fortinet · Valid until 26 January 2028
+<p align="center">
+  <a href="https://github.com/Arunrajdamera?tab=repositories">All repositories</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Arunrajdamera/ai-agent-security-fix/actions/workflows/ci.yml">Agent tests</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System/actions/workflows/tests.yml">Login tests</a>
+</p>
