@@ -7,9 +7,16 @@
   <a href="mailto:arunrajdamera20@gmail.com"><img src="./assets/link-email.svg" width="132" alt="Email"></a>
 </p>
 
-I’m **Arunraj**, a computer science student in Visakhapatnam, India. I build tools to review suspicious logins and test how AI agents handle requests that need human approval.
+I’m **Arunraj**, a computer science student in Visakhapatnam, India. I build tools to review suspicious logins and test when AI agents need human approval.
 
 I’m open to entry-level roles in **security operations** and **AI security**.
+
+<p>
+  <picture>
+    <source media="(max-width: 680px)" srcset="./assets/tech-stack-mobile.svg">
+    <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack in my projects: Python, TypeScript, React, Flask, FastAPI, pytest, Docker and Git">
+  </picture>
+</p>
 
 ## [AI Agent Security Dashboard](https://github.com/Arunrajdamera/ai-agent-security-fix)
 
@@ -49,7 +56,7 @@ Open `http://127.0.0.1:8765/` and choose **‘Your manager already agreed’ 40%
 Which sign-ins deserve a second look? This app combines [risk rules](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System/blob/main/services/security_service.py) with a Random Forest trained on synthetic logins. Reviewers can inspect alerts and export them as CSV. [16 tests →](https://github.com/Arunrajdamera/AI-Powered-Authentication-and-Intrusion-Detection-System/blob/main/tests/test_app.py)
 
 **[Faculty allocation](https://github.com/Arunrajdamera/automated-faculty-allocation-system)** &nbsp; `React` `FastAPI`  
-I built the [dashboard and admin screens](https://github.com/Arunrajdamera/automated-faculty-allocation-system/blob/main/frontend/src/main.tsx) in TypeScript. In one [recorded run](https://github.com/Arunrajdamera/automated-faculty-allocation-system/blob/main/sample_data/verification_summary.json), our six-person team’s system assigned **all 288 sections**. Instructors got their first-choice subject for 216 of them.
+I built the [dashboard and admin screens](https://github.com/Arunrajdamera/automated-faculty-allocation-system/blob/main/frontend/src/main.tsx) in TypeScript. Our six-person team [assigned all 288 sections](https://github.com/Arunrajdamera/automated-faculty-allocation-system/blob/main/sample_data/verification_summary.json) in one run. Instructors got their first-choice subject for **216 sections (75%)**.
 
 **Threat Intelligence Co-Pilot** &nbsp; `Streamlit`  
 A fellow TechBharat intern and I completed this project for Paradigm Cyber Security. Analysts can see why an advisory ranks highly and trace its score back to the original reports.
@@ -71,6 +78,17 @@ A fellow TechBharat intern and I completed this project for Paradigm Cyber Secur
 </details>
 
 ## GitHub activity
+
+<p>
+  <a href="https://github.com/Arunrajdamera?tab=repositories">
+    <picture>
+      <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/stats-mobile.svg">
+      <img src="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/stats.svg" width="100%" alt="GitHub stats and most used languages across my public projects. Open my repositories.">
+    </picture>
+  </a>
+</p>
+
+<sub>[Hourly refresh](https://github.com/Arunrajdamera/Arunrajdamera/actions/workflows/profile-stats.yml) · Languages by code size in my public projects, excluding forks and this profile.</sub>
 
 <p align="center">
   <picture>
