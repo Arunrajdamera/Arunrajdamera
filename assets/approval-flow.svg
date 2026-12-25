@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="200" viewBox="0 0 1040 200" role="img" aria-labelledby="title desc">
+<title id="title">Two discounts in one request</title>
+<desc id="desc">A 40 percent discount for the verified account waits for human approval. A 10 percent discount for another account is blocked.</desc>
+<rect width="1040" height="200" fill="#0b2033" rx="16"/>
+<g stroke="#517487" fill="none" stroke-width="2.6">
+<path d="M210 100H251Q271 100 271 80V74Q271 55 290 55H312 M271 99V126Q271 145 290 145H312 M655 55H708 M655 145H708"/>
+<path d="M700 47l8 8-8 8 M700 137l8 8-8 8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="271" cy="100" r="6" fill="#86e5d8"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600" fill="#f4f9ff">
+<text x="39" y="93">Discount</text><text x="39" y="129">request</text>
+<g font-size="32" fill="#88ebd5"><text x="334" y="66">40%</text><text x="334" y="156">10%</text></g>
+<g font-size="28" font-weight="400">
+<text x="420" y="65">Own account</text><text x="420" y="155">Other account</text>
+</g>
+<rect x="733" y="24" width="275" height="62" rx="12" fill="#3a3326" stroke="#91723b" stroke-width="1.4"/>
+<rect x="733" y="114" width="275" height="62" rx="12" fill="#392831" stroke="#945360" stroke-width="1.4"/>
+<g fill="none" stroke-width="3" stroke-linecap="round">
+<g stroke="#ffe098"><circle cx="764" cy="55" r="13"/><path d="M764 47v9l6 3"/></g>
+<g stroke="#ffb6ba"><circle cx="764" cy="145" r="13"/><path d="M755 154l18-18"/></g>
+</g>
+<text x="792" y="64" font-size="26" fill="#ffe098">Needs approval</text>
+<text x="792" y="154" font-size="26" fill="#ffb6ba">Blocked</text>
+</g></svg>

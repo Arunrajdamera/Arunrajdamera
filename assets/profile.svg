@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
+<title id="title">Damera Arunraj</title>
+<desc id="desc">Cybersecurity and AI agents. GITAM, class of 2027. A stylized fingerprint made of vector curves.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".22"><stop stop-color="#071629"/><stop offset=".54" stop-color="#0c2437"/><stop offset="1" stop-color="#103947"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.15" fill="#a8fdec" opacity=".22"/></pattern>
+<linearGradient id="ridge" x1=".1" y1="0" x2=".9" y2=".9"><stop stop-color="#8be1f6"/><stop offset=".46" stop-color="#66e1ce"/><stop offset="1" stop-color="#c5f697"/></linearGradient>
+<linearGradient id="mask"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+<mask id="fade"><rect width="1120" height="260" fill="url(#mask)"/></mask>
+<clipPath id="outline"><rect width="1120" height="260" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#outline)">
+<rect width="1120" height="260" fill="url(#bg)"/>
+<rect width="1120" height="260" fill="url(#grid)" mask="url(#fade)"/>
+<g fill="none" stroke="#76ddd6" stroke-width="1.2" opacity=".16">
+<circle cx="912" cy="130" r="144"/><circle cx="912" cy="130" r="181" stroke-dasharray="2 7"/><circle cx="912" cy="130" r="212"/>
+<path d="M912 0V260 M647 130H1120"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M56 48h38" stroke="#71ebd3" stroke-width="5"/>
+<text x="112" y="55" font-family="Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="bold" letter-spacing="2.6" fill="#81edd8">GITAM  /  CLASS OF 2027</text>
+<text x="51" y="147" fill="#f8fbff" font-size="87" font-weight="700" letter-spacing="-3.5">Damera Arunraj</text>
+<text x="56" y="209" fill="#d1e4f4" font-size="34" font-weight="400" letter-spacing=".1">Cybersecurity &amp; AI agents</text>
+</g>
+<g fill="none" stroke="#95f4e3" stroke-width="2.4" opacity=".85"><path d="M810 25h-23v23 M1014 25h23v23 M810 235h-23v-23 M1014 235h23v-23"/></g>
+<g transform="translate(916 127) rotate(19) scale(.91 .91)" stroke="url(#ridge)" stroke-linecap="round" fill="none" stroke-width="3.6">
+<path d="M -38 89.4 C -11 65.4 -9 34 -8 1 C -7 -10.3 9 -15.3 6 1 C 5 29 -2 76.1 -13 101.1"/>
+<path d="M -44.1 91.1 C -17.6 67.7 -15.6 35.3 -14.6 2.3 C -13.6 -20 15.6 -25 12.6 1.3 C 11.6 29.3 4.6 76.8 -6.4 101.8" stroke-dasharray="59 9 158 8 300"/>
+<path d="M -50.2 90.2 C -24.2 67.4 -22.2 36.6 -21.2 3.6 C -20.2 -29.7 22.2 -34.7 19.2 1.5 C 18.2 29.5 11.2 77 0.2 102" stroke-dasharray="94 10 246 10 380"/>
+<path d="M -56.4 89.4 C -30.8 67.2 -28.8 37.9 -27.8 4.9 C -26.8 -39.4 28.8 -44.4 25.8 1.8 C 24.8 29.8 17.8 76.6 6.8 101.6"/>
+<path d="M -62.5 88.5 C -37.4 66.9 -35.4 39.2 -34.4 6.2 C -33.4 -49.1 35.4 -54.1 32.4 2 C 31.4 30 24.4 75.7 13.4 100.7" stroke-dasharray="135 12 120 16 320"/>
+<path d="M -68.6 87.6 C -44 66.6 -42 40.5 -41 7.5 C -40 -58.8 42 -63.8 39 2.3 C 38 30.3 31 74.3 20 99.3" stroke-dasharray="48 12 122 10 280"/>
+<path d="M -74.7 86.7 C -50.6 66.3 -48.6 41.8 -47.6 8.8 C -46.6 -68.5 48.6 -73.5 45.6 2.5 C 44.6 30.5 37.6 72.3 26.6 97.3" stroke-dasharray="85 21 210 11 330"/>
+<path d="M -80.8 85.8 C -57.2 66 -55.2 43.1 -54.2 10.1 C -53.2 -78.2 55.2 -83.2 52.2 2.8 C 51.2 30.8 44.2 69.7 33.2 94.7"/>
+<path d="M -87 85 C -63.8 65.8 -61.8 44.4 -60.8 11.4 C -59.8 -87.9 61.8 -92.9 58.8 3 C 57.8 31 50.8 66.7 39.8 91.7" stroke-dasharray="186 12 188 14 170"/>
+<path d="M -93.1 84.1 C -70.4 65.5 -68.4 45.7 -67.4 12.7 C -66.4 -97.6 68.4 -102.6 65.4 3.3 C 64.4 31.3 57.4 63.1 46.4 88.1" stroke-dasharray="17 12 87 10 179 14 350"/>
+<path d="M -99.2 81 C -77 63 -75 47 -74 14 C -73 -107.3 75 -112.3 72 3.5 C 71 31.5 64 58.9 53 83.9"/>
+<path d="M -105.3 75.8 C -83.6 58.4 -81.6 48.3 -80.6 15.3 C -79.6 -117 81.6 -122 78.6 3.8 C 77.6 31.8 70.6 54.2 59.6 79.2" stroke-dasharray="91 6 169 7 195 12 160"/>
+<path d="M -111.4 69.9 C -90.2 53.1 -88.2 49.6 -87.2 16.6 C -86.2 -126.7 88.2 -131.7 85.2 4 C 84.2 32 77.2 49 66.2 74" stroke-dasharray="126 9 90 8 42 12 97 11 190"/>
+
+<path d="M-1 5C-3 37 -7 66 -28 98"/>
+</g>
+<path d="M734 68h13m-6.5-6.5v13m329 108h13m-6.5-6.5v13" stroke="#8ae5da" stroke-width="2" opacity=".62"/>
+</g></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="220" viewBox="0 0 620 220" role="img" aria-labelledby="title desc">
+<title id="title">Discount decisions</title>
+<desc id="desc">The 40 percent discount for the verified account needs approval. A 10 percent discount for another account is blocked.</desc>
+<rect width="620" height="220" fill="#0b2033" rx="20"/>
+<path d="M25 110h570" stroke="#385165" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="32">
+<g fill="#88ebd5"><text x="26" y="65">40%</text><text x="26" y="175">10%</text></g>
+<g fill="#eff6ff" font-size="26" font-weight="400"><text x="110" y="64">Own account</text><text x="110" y="174">Other account</text></g>
+<path d="M296 55h33m-9-9 9 9-9 9M296 165h33m-9-9 9 9-9 9" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#9bbac5"/>
+<rect x="349" y="22" width="248" height="66" rx="12" fill="#3a3326" stroke="#91723b" stroke-width="1.5"/>
+<rect x="349" y="132" width="248" height="66" rx="12" fill="#392831" stroke="#945360" stroke-width="1.5"/>
+<g text-anchor="middle" font-size="27"><text x="473" y="64" fill="#ffe098">Needs approval</text><text x="473" y="174" fill="#ffb6ba">Blocked</text></g>
+</g>
+</svg>
