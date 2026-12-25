@@ -10,7 +10,6 @@ on:
 permissions:
   contents: write
 
-
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -29,6 +28,7 @@ jobs:
         run: |
           node <<'NODE'
           const fs = require('node:fs');
+          fs.mkdirSync('framed', {recursive: true});
           for (const file of ['dist/github-snake.svg', 'dist/github-snake-dark.svg']) {
             const svg = fs.readFileSync(file, 'utf8');
             const [x,y,w,h] = svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
@@ -43,7 +43,7 @@ jobs:
             const framed = svg.replace(/viewBox="[^"]+"/, `viewBox="${x} ${top} ${w} ${height}"`)
               .replace(/height="\d+"/, `height="${height}"`)
               .replace('</style>', '@media(prefers-reduced-motion:reduce){.c,.s,.u{animation:none!important}}</style>'+header);
-            fs.writeFileSync(file,framed);
+            fs.writeFileSync('framed/'+file.split('/').pop(),framed);
           }
           NODE
 
@@ -51,6 +51,6 @@ jobs:
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: framed
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
