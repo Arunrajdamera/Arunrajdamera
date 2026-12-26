@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="348" viewBox="0 0 1060 348" role="img" aria-labelledby="title description" font-family="Consolas,'Liberation Mono','Courier New',monospace" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">About me · Arunraj’s terminal</title>
+<desc id="description">Computer science student in Visakhapatnam, India. My interests include security operations, AI agent security and digital forensics.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#061326"/><stop offset="1" stop-color="#0b2038"/></linearGradient>
+  <linearGradient id="mesh" x2=".8" y2=".8"><stop stop-color="#9c8aff"/><stop offset=".52" stop-color="#49adff"/><stop offset="1" stop-color="#35eae3"/></linearGradient>
+  <radialGradient id="sphere" cx=".67" cy=".35" r=".73"><stop stop-color="#124d76"/><stop offset=".63" stop-color="#081d42"/><stop offset="1" stop-color="#2b3e89"/></radialGradient>
+  <radialGradient id="aura"><stop stop-color="#177dfe" stop-opacity=".5"/><stop offset="1" stop-color="#178afe" stop-opacity="0"/></radialGradient>
+  <pattern id="lattice" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#51c7f1" opacity=".27"/></pattern>
+  <filter id="soft" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+  <clipPath id="reveal0" clipPathUnits="userSpaceOnUse"><rect x="-361" y="-40" width="361" height="52" class="move0"/></clipPath>
+<clipPath id="reveal1" clipPathUnits="userSpaceOnUse"><rect x="-323" y="-40" width="323" height="52" class="move1"/></clipPath>
+<clipPath id="reveal2" clipPathUnits="userSpaceOnUse"><rect x="-323" y="-40" width="323" height="52" class="move2"/></clipPath>
+
+</defs>
+<style>
+.motion{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .still{display:none}
+  .motion{display:inline}
+  @keyframes show{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.24}}
+  .caret{animation:blink 1s steps(1,end) infinite}
+  @keyframes type0{0%{transform:translateX(0)}11%,27%{transform:translateX(361px)}33.32%,100%{transform:translateX(0)}}
+.move0{animation:type0 15s steps(19,end) 0s infinite}.phrase0{opacity:0;animation:show 15s linear 0s infinite}
+@keyframes type1{0%{transform:translateX(0)}11%,27%{transform:translateX(323px)}33.32%,100%{transform:translateX(0)}}
+.move1{animation:type1 15s steps(17,end) 5s infinite}.phrase1{opacity:0;animation:show 15s linear 5s infinite}
+@keyframes type2{0%{transform:translateX(0)}11%,27%{transform:translateX(323px)}33.32%,100%{transform:translateX(0)}}
+.move2{animation:type2 15s steps(17,end) 10s infinite}.phrase2{opacity:0;animation:show 15s linear 10s infinite}
+
+}
+</style>
+<rect x="1" y="1" width="1058" height="346" rx="18" fill="url(#bg)" stroke="#254665" stroke-width="2"/>
+<path d="M38 20l10 9-10 9m16 0h14" stroke="#55f2e3" stroke-width="3.5" fill="none" />
+<text x="87" y="37" font-size="24" fill="#d7eaff">About me</text>
+<text x="943" y="36" text-anchor="end" font-size="19" fill="#a7c2df">~/security-lab</text>
+<circle cx="983" cy="29" r="6" fill="#a184ff" opacity="1"/><circle cx="1004" cy="29" r="6" fill="#5096ff" opacity="1"/><circle cx="1025" cy="29" r="6" fill="#55f2e3" opacity="1"/>
+<path d="M1 58H1059" stroke="#28435e" stroke-width="1.5" fill="none" />
+<g transform="translate(828 204) scale(1)"><g fill="none">
+  <circle r="178" fill="url(#aura)"/>
+  <rect x="-191" y="-136" width="378" height="272" fill="url(#lattice)"/>
+  <path d="M-166 -83v-18h18M166 -83v-18h-18M-166 83v18h18M166 83v18h-18" stroke="#458dc0" stroke-width="1.8"/>
+  <circle r="120" stroke="#529adb" opacity=".55" stroke-width="3.8" stroke-dasharray="1 10.1"/>
+  <ellipse rx="160" ry="37" transform="rotate(-23)" stroke="#57e7de" stroke-width="1.5" opacity=".46"/>
+  <ellipse rx="144" ry="44" transform="rotate(31)" stroke="#aa89ff" stroke-width="1.6" opacity=".56"/>
+  <circle r="101" fill="url(#sphere)" stroke="#2ad3ea" opacity=".93" stroke-width="2"/>
+  <g transform="rotate(17)"><path d="M0 -101 A99.47 101 0 0 0 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A88.34 101 0 0 0 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A68.88 101 0 0 0 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A44.28 101 0 0 0 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A15.80 101 0 0 0 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A15.80 101 0 0 1 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A44.28 101 0 0 1 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A68.88 101 0 0 1 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A88.34 101 0 0 1 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M0 -101 A99.47 101 0 0 1 0 101" stroke="url(#mesh)" stroke-width="1.25" fill="none" opacity=".83"/><path d="M-26.14 -97.56H26.14" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-50.50 -87.47H50.50" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-71.42 -71.42H71.42" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-87.47 -50.50H87.47" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-97.56 -26.14H97.56" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-101.00 0.00H101.00" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-97.56 26.14H97.56" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-87.47 50.50H87.47" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-71.42 71.42H71.42" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-50.50 87.47H50.50" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/><path d="M-26.14 97.56H26.14" stroke="#45adf2" stroke-width="1.15" fill="none" opacity=".52"/></g>
+  <circle cx="0" cy="0" r="102" fill="none" stroke="url(#mesh)" stroke-width="2.3" />
+  <g transform="rotate(31)"><path d="M-144 0A144 44 0 0 0 144 0" stroke="#b08aff" stroke-width="6" fill="none" opacity=".28" filter="url(#soft)"/><path d="M-144 0A144 44 0 0 0 144 0" stroke="#b08aff" stroke-width="2" fill="none" /><circle cx="-116" cy="26" r="11.200000000000001" fill="#b08aff" opacity="0.14"/><circle cx="-116" cy="26" r="6.4" fill="none" stroke="#b08aff" stroke-width="1.3" opacity=".74"/><circle cx="-116" cy="26" r="3.2" fill="#b08aff" opacity="1"/><circle cx="-116" cy="26" r="1.6" fill="#eaffff" opacity="1"/></g>
+  <g transform="rotate(-23)"><path d="M-160 0A160 37 0 0 0 160 0" stroke="#4afeec" stroke-width="6" fill="none" opacity=".28" filter="url(#soft)"/><path d="M-160 0A160 37 0 0 0 160 0" stroke="#4afeec" stroke-width="2" fill="none" /><circle cx="131" cy="21" r="11.200000000000001" fill="#4afeec" opacity="0.14"/><circle cx="131" cy="21" r="6.4" fill="none" stroke="#4afeec" stroke-width="1.3" opacity=".74"/><circle cx="131" cy="21" r="3.2" fill="#4afeec" opacity="1"/><circle cx="131" cy="21" r="1.6" fill="#eaffff" opacity="1"/></g>
+  <path d="M-67 -29L-6 -59 47 -20 70 -55M-6 -59L14 -5 47 -20" stroke="#58defa" stroke-width="1.5" fill="none" opacity=".76"/>
+  <circle cx="-67" cy="-29" r="10.5" fill="#79eaff" opacity="0.14"/><circle cx="-67" cy="-29" r="6" fill="none" stroke="#79eaff" stroke-width="1.3" opacity=".74"/><circle cx="-67" cy="-29" r="3" fill="#79eaff" opacity="1"/><circle cx="-67" cy="-29" r="1.5" fill="#eaffff" opacity="1"/><circle cx="-6" cy="-59" r="11.200000000000001" fill="#46fff4" opacity="0.14"/><circle cx="-6" cy="-59" r="6.4" fill="none" stroke="#46fff4" stroke-width="1.3" opacity=".74"/><circle cx="-6" cy="-59" r="3.2" fill="#46fff4" opacity="1"/><circle cx="-6" cy="-59" r="1.6" fill="#eaffff" opacity="1"/><circle cx="47" cy="-20" r="15.75" fill="#58ffda" opacity="0.14"/><circle cx="47" cy="-20" r="9" fill="none" stroke="#58ffda" stroke-width="1.3" opacity=".74"/><circle cx="47" cy="-20" r="4.5" fill="#58ffda" opacity="1"/><circle cx="47" cy="-20" r="2.25" fill="#eaffff" opacity="1"/>
+  <circle cx="70" cy="-55" r="8.4" fill="#73beff" opacity="0.14"/><circle cx="70" cy="-55" r="4.8" fill="none" stroke="#73beff" stroke-width="1.3" opacity=".74"/><circle cx="70" cy="-55" r="2.4" fill="#73beff" opacity="1"/><circle cx="70" cy="-55" r="1.2" fill="#eaffff" opacity="1"/><circle cx="14" cy="-5" r="8.75" fill="#c7adff" opacity="0.14"/><circle cx="14" cy="-5" r="5" fill="none" stroke="#c7adff" stroke-width="1.3" opacity=".74"/><circle cx="14" cy="-5" r="2.5" fill="#c7adff" opacity="1"/><circle cx="14" cy="-5" r="1.25" fill="#eaffff" opacity="1"/>
+</g></g>
+<text x="38" y="108" font-size="24" font-weight="600"><tspan fill="#55f2e3">arunraj@lab</tspan><tspan fill="#8ba6c6">:</tspan><tspan fill="#bc99ff">~</tspan><tspan fill="#83b6fd">$ </tspan><tspan fill="#e6f3ff">whoami</tspan></text>
+<text x="38" y="159" font-family="Arial,Helvetica,sans-serif" font-size="36" fill="#f0f7ff" font-weight="bold" letter-spacing="-.65">Computer science student</text>
+<g transform="translate(38 178)" stroke="#6aaeff" stroke-width="2" fill="none"><path d="M19 9c0 6-9 14-9 14S1 15 1 9a9 9 0 1 1 18 0Z"/><circle cx="10" cy="9" r="3"/></g>
+<text x="70" y="197" font-size="23" fill="#bbd2e9">Visakhapatnam, India</text>
+<text x="38" y="255" font-size="24" font-weight="600"><tspan fill="#55f2e3">arunraj@lab</tspan><tspan fill="#8ba6c6">:</tspan><tspan fill="#bc99ff">~</tspan><tspan fill="#83b6fd">$ </tspan><tspan fill="#e6f3ff">cat focus.txt</tspan></text>
+<g transform="translate(38 304)">
+  <g class="still"><g fill="#55f2e3" font-size="25" font-weight="bold" font-family="Arial,Helvetica,sans-serif"><text y="-14">Security operations · AI agent security</text><text y="16">Digital forensics</text></g></g>
+  <g class="motion"><g class="phrase0"><g clip-path="url(#reveal0)"><text textLength="361" lengthAdjust="spacingAndGlyphs" font-size="31.5" y="0" fill="#55f2e3" font-weight="bold">Security operations</text></g><g class="move0"><rect class="caret" x="3" y="-25" width="16" height="29" rx="1" fill="#55f2e3"/></g></g>
+<g class="phrase1"><g clip-path="url(#reveal1)"><text textLength="323" lengthAdjust="spacingAndGlyphs" font-size="31.5" y="0" fill="#55f2e3" font-weight="bold">AI agent security</text></g><g class="move1"><rect class="caret" x="3" y="-25" width="16" height="29" rx="1" fill="#55f2e3"/></g></g>
+<g class="phrase2"><g clip-path="url(#reveal2)"><text textLength="323" lengthAdjust="spacingAndGlyphs" font-size="31.5" y="0" fill="#55f2e3" font-weight="bold">Digital forensics</text></g><g class="move2"><rect class="caret" x="3" y="-25" width="16" height="29" rx="1" fill="#55f2e3"/></g></g>
+</g>
+</g>
+</svg>

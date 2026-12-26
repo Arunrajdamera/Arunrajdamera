@@ -8,15 +8,19 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#internships">Internships</a> &nbsp;·&nbsp;
-  <a href="#credentials-and-training">Credentials</a> &nbsp;·&nbsp;
-  <a href="#github-activity">GitHub activity</a>
+  <a href="#featured-projects">Projects</a>&nbsp;&nbsp;&nbsp;<a href="#internships">Internships</a>&nbsp;&nbsp;&nbsp;<a href="#credentials-and-training">Credentials</a> &nbsp; <a href="#github-activity">Activity</a>&nbsp;&nbsp;&nbsp;<a href="#connect-with-me">Connect</a>
 </p>
 
-I’m **Arunraj**, a computer science student in Visakhapatnam, India. I’m looking for my first role in **security operations or AI security**.
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 960px)" srcset="./assets/about-terminal-still-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/about-terminal-still.svg">
+    <source media="(max-width: 960px)" srcset="./assets/about-terminal-mobile.svg">
+    <img src="./assets/about-terminal.svg" width="100%" alt="About me · Computer science student in Visakhapatnam, India. My interests are security operations, AI agent security and digital forensics.">
+  </picture>
+</p>
 
-I build tools that help people decide when to intervene. Which sign-in deserves a closer look? When should an AI assistant wait for a manager? I turn those questions into rules I can test and decisions someone else can review.
+I’m **Arunraj**. I build tools to help analysts decide which sign-ins need a closer look and when an AI agent should wait for human approval. I’m looking for an entry-level role in **security operations or AI security**.
 
 <p>
   <picture>
@@ -235,4 +239,38 @@ I helped preserve digital evidence and assisted with network analysis, including
 
 <p align="center"><img src="./assets/circuit.svg" width="100%" alt=""></p>
 
-**Let’s connect.** If you’re hiring for a junior security role or want to talk about one of these projects, [email me](mailto:arunrajdamera20@gmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/arunrajdamera20/).
+## Connect with me
+
+I’m happy to walk you through a project or talk about a junior security role on your team.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arunrajdamera20/">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/connect-linkedin-mobile.svg">
+      <img src="./assets/connect-linkedin.svg" width="23%" alt="Connect with Damera Arunraj on LinkedIn">
+    </picture>
+  </a>
+  <a href="https://github.com/Arunrajdamera?tab=repositories">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/connect-github-mobile.svg">
+      <img src="./assets/connect-github.svg" width="23%" alt="Explore Arunraj’s GitHub repositories">
+    </picture>
+  </a>
+  <a href="https://dameraarunraj.vercel.app/">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/connect-portfolio-mobile.svg">
+      <img src="./assets/connect-portfolio.svg" width="23%" alt="Visit Damera Arunraj’s portfolio">
+    </picture>
+  </a>
+  <a href="mailto:arunrajdamera20@gmail.com">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/connect-email-mobile.svg">
+      <img src="./assets/connect-email.svg" width="23%" alt="Email Arunraj at arunrajdamera20@gmail.com">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:arunrajdamera20@gmail.com">arunrajdamera20@gmail.com</a> &nbsp;
+  <a href="./Damera-Arunraj-Resume.pdf">Résumé&nbsp;(PDF)</a>
+</p>
