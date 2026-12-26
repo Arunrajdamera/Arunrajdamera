@@ -24,8 +24,8 @@ I’m **Arunraj**. I build tools to help analysts decide which sign-ins need a c
 
 <p>
   <picture>
-    <source media="(max-width: 680px)" srcset="./assets/tech-stack-mobile.svg">
-    <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack in my projects: Python, TypeScript, React, Flask, FastAPI, pytest, Docker and Git">
+    <source media="(max-width: 960px)" srcset="./assets/tech-stack-mobile.svg">
+    <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack · Programming languages — Python, TypeScript, JavaScript, SQL. Frameworks &amp; libraries — React, Flask, FastAPI, pytest. Cybersecurity tools — Wireshark, XRY, ProDiscover, Falcon Imager. DevOps — Git, Docker, GitHub Actions, Vercel.">
   </picture>
 </p>
 
@@ -169,10 +169,12 @@ I helped preserve digital evidence and assisted with network analysis, including
 </p>
 
 <p>
-  <picture>
-    <source media="(max-width: 960px)" srcset="./assets/credential-aws-mobile.svg">
-    <img src="./assets/credential-aws.svg" width="100%" alt="Course completion · AWS Incident Response Demonstrated · AWS Training &amp; Certification · Sep 2026">
-  </picture>
+  <a href="https://www.credly.com/badges/7f08bd8e-b7fc-4ec1-9935-3c5851ec566a/public_url" title="Verify certificate · AWS Incident Response Demonstrated on Credly">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/credential-aws-mobile.svg">
+      <img src="./assets/credential-aws.svg" width="100%" alt="Verify certificate for AWS Incident Response Demonstrated · AWS Training &amp; Certification · Microcredential · 7 Sep 2026">
+    </picture>
+  </a>
 </p>
 
 <p>
