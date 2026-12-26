@@ -211,20 +211,24 @@ I helped preserve digital evidence and assisted with network analysis, including
 <p>
   <a href="https://github.com/Arunrajdamera?tab=repositories">
     <picture>
-      <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/stats-mobile.svg">
-      <img src="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/stats.svg" width="100%" alt="GitHub stats and most used languages across my public projects. Open my repositories.">
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 960px)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/stats-still-mobile.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/stats-still.svg">
+      <source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/stats-mobile.svg">
+      <img src="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/stats.svg" width="100%" alt="GitHub stats and most used languages by code size. Open my public repositories.">
     </picture>
   </a>
 </p>
 
 <p>
   <picture>
-    <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/activity-mobile.svg">
-    <img src="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/activity.svg" width="100%" alt="Total GitHub contributions, current and longest streaks, and a daily contribution graph for the last 30 days">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 960px)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/activity-still-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/activity-still.svg">
+    <source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/activity-mobile.svg">
+    <img src="https://raw.githubusercontent.com/Arunrajdamera/Arunrajdamera/profile-stats/activity.svg" width="100%" alt="Total contributions, current and longest GitHub streaks, and the last 30 days of activity with active days and peak contributions.">
   </picture>
 </p>
 
-<sub>[Updated hourly](https://github.com/Arunrajdamera/Arunrajdamera/actions/workflows/profile-stats.yml) · Languages reflect code size in my public projects, excluding forks and this profile. Streaks use GitHub’s contribution calendar. An active streak continues until the end of the UTC day.</sub>
+<sub>[Updated hourly](https://github.com/Arunrajdamera/Arunrajdamera/actions/workflows/profile-stats.yml) · Language percentages use code size in my public projects, excluding forks and this profile. Streaks follow GitHub’s calendar and stay active through the end of the UTC day.</sub>
 
 <p align="center">
   <picture>
