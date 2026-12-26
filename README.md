@@ -40,6 +40,36 @@ I’m **Arunraj**. I build tools to help analysts decide which sign-ins need a c
 
 ## Featured projects
 
+<p><strong>Flagship security labs</strong> · 694 locally verified automated tests across two independently runnable, integrated projects. Both are MIT-licensed v1.0.0 releases developed with AI assistance using synthetic data. Hosted CI runs focused subsets.</p>
+
+<table>
+<tr><td>
+  <h3><a href="https://github.com/Arunrajdamera/AgentShield">AgentShield — AI Agent Security Gateway</a></h3>
+  <p><strong>AI Security · MCP · Authorization · Human-in-the-loop</strong></p>
+  <a href="https://github.com/Arunrajdamera/AgentShield/blob/v1.0.0/docs/screenshots/console.png"><img src="https://raw.githubusercontent.com/Arunrajdamera/AgentShield/v1.0.0/docs/screenshots/console.png" width="100%" alt="Actual AgentShield console showing synthetic security decisions and pending human review"></a>
+  <p>A local gateway enforcing least-privilege REST and MCP access, bounded delegation, single-use human approvals, emergency stops and tamper-evident decision receipts.</p>
+  <p><strong>261 local tests passed</strong> · Python, FastAPI, PostgreSQL 18, MCP, pytest, Docker</p>
+  <p><a href="https://github.com/Arunrajdamera/AgentShield/releases/tag/v1.0.0">v1.0.0 release</a> · <a href="https://github.com/Arunrajdamera/AgentShield/actions/workflows/checks.yml">Hosted CI</a> · <a href="https://github.com/Arunrajdamera/AgentShield/blob/v1.0.0/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/Arunrajdamera/AgentShield/blob/v1.0.0/docs/SECURITY_TEST_REPORT.md">Test evidence</a></p>
+  <p><a href="https://github.com/Arunrajdamera/AgentShield"><img src="./assets/action-github.svg" width="112" alt="AgentShield repository"></a> <a href="https://github.com/Arunrajdamera/AgentShield/blob/v1.0.0/docs/DEMO_GUIDE.md"><img src="./assets/action-guide.svg" width="134" alt="AgentShield demo guide"></a></p>
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+  <h3><a href="https://github.com/Arunrajdamera/SentinelX">SentinelX — AI-Assisted SOC Investigation Platform</a></h3>
+  <p><strong>Security Operations · Detection Engineering · Evidence-Grounded AI</strong></p>
+  <a href="https://github.com/Arunrajdamera/SentinelX/blob/v1.0.0/docs/screenshots/overview.png"><img src="https://raw.githubusercontent.com/Arunrajdamera/SentinelX/v1.0.0/docs/screenshots/overview.png" width="100%" alt="Actual SentinelX SOC dashboard with synthetic alerts and investigation workspace"></a>
+  <p>A local SOC lab for deterministic detection, incident correlation, evidence-backed analyst review and optional local Qwen2.5 assistance. Integrates AgentShield for protected response and supports synthetic Windows logons, Sigma selectors and offline OCSF and Splunk HEC-compatible exports.</p>
+  <p><strong>433 local tests passed</strong> · Python, FastAPI, React, TypeScript, PostgreSQL, Ollama, Sigma, OCSF</p>
+  <p><a href="https://github.com/Arunrajdamera/SentinelX/releases/tag/v1.0.0">v1.0.0 release</a> · <a href="https://github.com/Arunrajdamera/SentinelX/actions/workflows/checks.yml">Hosted CI</a> · <a href="https://github.com/Arunrajdamera/SentinelX/blob/v1.0.0/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/Arunrajdamera/SentinelX/blob/v1.0.0/docs/BENCHMARK_RESULTS.md">Evaluation and limitations</a></p>
+  <p><a href="https://github.com/Arunrajdamera/SentinelX"><img src="./assets/action-github.svg" width="112" alt="SentinelX repository"></a> <a href="https://github.com/Arunrajdamera/SentinelX/blob/v1.0.0/docs/DEMO_GUIDE.md"><img src="./assets/action-guide.svg" width="134" alt="SentinelX demo guide"></a></p>
+</td></tr>
+</table>
+
+<sub>Both are local synthetic security laboratories, not production deployments. Live Splunk integration is untested. See the linked evaluation reports for detection, correlation and model limitations.</sub>
+
+### More projects
+
 <table>
 <tr><td>
   <a href="https://github.com/Arunrajdamera/ai-agent-security-fix">
