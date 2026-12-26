@@ -1,4 +1,11 @@
-![Damera Arunraj · Cybersecurity and AI Agents](assets/security-lab.webp)
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 960px)" srcset="./assets/neon-lab-still-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-lab-still.svg">
+    <source media="(max-width: 960px)" srcset="./assets/neon-lab-mobile.svg">
+    <img src="./assets/neon-lab.svg" width="100%" alt="Damera Arunraj · Cybersecurity and AI Agents">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://dameraarunraj.vercel.app/"><img src="./assets/link-portfolio.svg" width="132" alt="Portfolio"></a>
