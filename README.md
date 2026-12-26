@@ -126,31 +126,77 @@ Open `http://127.0.0.1:8765/` and choose **‘Your manager already agreed’ 40%
 
 ## Internships
 
-### AI for Public Good Intern
-**TechBharat AI Centre of Excellence** · 2026
+<p>
+  <picture>
+    <source media="(max-width: 960px)" srcset="./assets/internships-mobile.svg">
+    <img src="./assets/internships.svg" width="100%" alt="AI for Public Good Intern at TechBharat AI Centre of Excellence · Sep – Dec 2026 (program dates). Software Development Intern at GITAM · Faculty Allocation Team · May – Jul 2026. Cybersecurity Intern at Cyber Crime Police Station, Visakhapatnam · Jan – Mar 2026.">
+  </picture>
+</p>
 
-A fellow intern and I completed the **Threat Intelligence Co-Pilot** for Paradigm Cyber Security. Our Python and Streamlit dashboard ranks advisories by severity, evidence of exploitation, recency and relevance.
+**Threat intelligence · TechBharat**  
+A fellow intern and I completed the **Threat Intelligence Co-Pilot** for Paradigm Cyber Security. Our Python and Streamlit dashboard ranks advisories by severity, evidence of exploitation, recency and relevance. Analysts can trace a score back to the source reports and check the AI summary.
 
-Analysts can see what contributed to a score, compare reports about the same vulnerability and check an AI summary against the original sources.
+**[Faculty allocation](https://github.com/Arunrajdamera/automated-faculty-allocation-system) · GITAM**  
+I connected the dashboard to FastAPI and mapped each response field to its table column. I checked totals against Excel and PDF reports and helped the team set up Docker.
 
-### Software Development Intern
-**University faculty allocation team** · May – July 2026
-
-I connected the faculty allocation screens to FastAPI and mapped each response field to its table column. I checked the dashboard totals against Excel and PDF reports and helped the team set up Docker.
-
-### Cybersecurity Intern
-**Cyber Crime Police Station, Visakhapatnam** · January – March 2026
-
+**Digital forensics · Visakhapatnam City Police**  
 I helped preserve digital evidence and assisted with network analysis, including reviews of call and IP detail records. I used **XRY** for mobile forensics, **ProDiscover** for disk analysis and **Falcon Imager** for forensic imaging.
+
+<p align="center"><img src="./assets/circuit.svg" width="100%" alt=""></p>
 
 ## Credentials and training
 
-- **Agentic AI Certified Foundations Associate** · Oracle University · December 2026
-- **AI Agent Security & Prompt Injection with IBM** · ProoV project completion · December 2026
-- **AWS Incident Response Demonstrated** · AWS Training & Certification course · September 2026
-- **[Junior Cybersecurity Analyst Career Path Exam](https://www.netacad.com/recognitions/verify/55fc6fa4-43ba-4ba6-a09b-f8ba80c49204)** · Cisco Networking Academy · August 2026
-- **[Google Cybersecurity](https://coursera.org/verify/professional-cert/F88EZRR4VXXQ)** · Google via Coursera · May 2026
-- **Fortinet Certified Fundamentals in Cybersecurity** · Fortinet · Valid through 26 January 2028
+<p>
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=08ef598822e4b601827ce2dfad6253767330ddf6e18fc6413d48257ea8a842b8" title="Verify certificate · Agentic AI Certified Foundations Associate">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/credential-oracle-mobile.svg">
+      <img src="./assets/credential-oracle.svg" width="100%" alt="Verify certificate for Agentic AI Certified Foundations Associate · Oracle University · Dec 2026 · Valid until 23 Dec 2028">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://goproov.com/verify/7d04410636f31ec2932c3d92f789316a940c899ce92a9971d9d82818acbc5a90" title="Verify certificate · AI Agent Security &amp; Prompt Injection with IBM">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/credential-proov-mobile.svg">
+      <img src="./assets/credential-proov.svg" width="100%" alt="Verify certificate for AI Agent Security &amp; Prompt Injection with IBM · ProoV · Project completion · Dec 2026">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <picture>
+    <source media="(max-width: 960px)" srcset="./assets/credential-aws-mobile.svg">
+    <img src="./assets/credential-aws.svg" width="100%" alt="Course completion · AWS Incident Response Demonstrated · AWS Training &amp; Certification · Sep 2026">
+  </picture>
+</p>
+
+<p>
+  <a href="https://www.netacad.com/recognitions/verify/55fc6fa4-43ba-4ba6-a09b-f8ba80c49204" title="Verify certificate · Junior Cybersecurity Analyst Career Path Exam">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/credential-cisco-mobile.svg">
+      <img src="./assets/credential-cisco.svg" width="100%" alt="Verify certificate for Junior Cybersecurity Analyst Career Path Exam · Cisco Networking Academy · Aug 2026">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://coursera.org/verify/professional-cert/F88EZRR4VXXQ" title="Verify certificate · Google Cybersecurity">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/credential-google-mobile.svg">
+      <img src="./assets/credential-google.svg" width="100%" alt="Verify certificate for Google Cybersecurity · Google via Coursera · Professional Certificate · May 2026">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://training.fortinet.com/admin/tool/certificate/index.php?code=1218154477AD" title="Verify certificate · Fortinet Certified Fundamentals in Cybersecurity">
+    <picture>
+      <source media="(max-width: 960px)" srcset="./assets/credential-fortinet-mobile.svg">
+      <img src="./assets/credential-fortinet.svg" width="100%" alt="Verify certificate for Fortinet Certified Fundamentals in Cybersecurity · Fortinet · Jan 2026 · Valid until 26 Jan 2028">
+    </picture>
+  </a>
+</p>
 
 <p align="center"><img src="./assets/circuit.svg" width="100%" alt=""></p>
 
