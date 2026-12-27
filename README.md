@@ -40,33 +40,47 @@ I’m **Arunraj**. I build tools to help analysts decide which sign-ins need a c
 
 ## Featured projects
 
-<p><strong>Flagship security labs</strong> · 694 locally verified automated tests across two independently runnable, integrated projects. Both are MIT-licensed v1.0.0 releases developed with AI assistance using synthetic data. Hosted CI runs focused subsets.</p>
+**Security engineering** · Two persistent Windows applications, one protected response. Both MIT-licensed v2.0.0 releases use synthetic data and were developed with AI assistance.
 
 <table>
 <tr><td>
-  <h3><a href="https://github.com/Arunrajdamera/AgentShield">AgentShield — AI Agent Security Gateway</a></h3>
-  <p><strong>AI Security · MCP · Authorization · Human-in-the-loop</strong></p>
-  <a href="https://github.com/Arunrajdamera/AgentShield/blob/v1.0.0/docs/screenshots/console.png"><img src="https://raw.githubusercontent.com/Arunrajdamera/AgentShield/v1.0.0/docs/screenshots/console.png" width="100%" alt="Actual AgentShield console showing synthetic security decisions and pending human review"></a>
-  <p>A local gateway enforcing least-privilege REST and MCP access, bounded delegation, single-use human approvals, emergency stops and tamper-evident decision receipts.</p>
-  <p><strong>261 local tests passed</strong> · Python, FastAPI, PostgreSQL 18, MCP, pytest, Docker</p>
-  <p><a href="https://github.com/Arunrajdamera/AgentShield/releases/tag/v1.0.0">v1.0.0 release</a> · <a href="https://github.com/Arunrajdamera/AgentShield/actions/workflows/checks.yml">Hosted CI</a> · <a href="https://github.com/Arunrajdamera/AgentShield/blob/v1.0.0/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/Arunrajdamera/AgentShield/blob/v1.0.0/docs/SECURITY_TEST_REPORT.md">Test evidence</a></p>
-  <p><a href="https://github.com/Arunrajdamera/AgentShield"><img src="./assets/action-github.svg" width="112" alt="AgentShield repository"></a> <a href="https://github.com/Arunrajdamera/AgentShield/blob/v1.0.0/docs/DEMO_GUIDE.md"><img src="./assets/action-guide.svg" width="134" alt="AgentShield demo guide"></a></p>
+  <a href="https://github.com/Arunrajdamera/AgentShield">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 960px)" srcset="./assets/project-agentshield-still-mobile.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-agentshield-still.svg">
+      <source media="(max-width: 960px)" srcset="./assets/project-agentshield-mobile.svg">
+      <img src="./assets/project-agentshield.svg" width="100%" alt="AgentShield · AI agent security gateway">
+    </picture>
+  </a>
+  <p>Can a support agent escalate a ticket twice? AgentShield checks the owner’s consent, the agent’s grant and a separate administrator’s approval. <a href="https://github.com/Arunrajdamera/AgentShield/blob/v2.0.0/tests/a3/test_approval.py">Ten concurrent attempts</a> produced one queue entry.</p>
+  <p><strong><a href="https://github.com/Arunrajdamera/AgentShield/blob/v2.0.0/docs/showcase/EVIDENCE.md">267 verified local tests</a></strong> · <a href="https://github.com/Arunrajdamera/AgentShield/actions/workflows/checks.yml">Focused CI</a> · <a href="https://github.com/Arunrajdamera/AgentShield/blob/v2.0.0/docs/showcase/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/Arunrajdamera/AgentShield/blob/v2.0.0/docs/showcase/dashboard.png">Dashboard</a> · <a href="https://github.com/Arunrajdamera/AgentShield/releases/tag/v2.0.0">v2.0.0</a></p>
+  <p>
+    <a href="https://github.com/Arunrajdamera/AgentShield"><img src="./assets/action-github.svg" width="112" alt="AgentShield on GitHub"></a>
+    <a href="https://github.com/Arunrajdamera/AgentShield/blob/v2.0.0/README.md#screen-tour"><img src="./assets/action-guide.svg" width="134" alt="AgentShield demo guide"></a>
+  </p>
 </td></tr>
 </table>
 
 <table>
 <tr><td>
-  <h3><a href="https://github.com/Arunrajdamera/SentinelX">SentinelX — AI-Assisted SOC Investigation Platform</a></h3>
-  <p><strong>Security Operations · Detection Engineering · Evidence-Grounded AI</strong></p>
-  <a href="https://github.com/Arunrajdamera/SentinelX/blob/v1.0.0/docs/screenshots/overview.png"><img src="https://raw.githubusercontent.com/Arunrajdamera/SentinelX/v1.0.0/docs/screenshots/overview.png" width="100%" alt="Actual SentinelX SOC dashboard with synthetic alerts and investigation workspace"></a>
-  <p>A local SOC lab for deterministic detection, incident correlation, evidence-backed analyst review and optional local Qwen2.5 assistance. Integrates AgentShield for protected response and supports synthetic Windows logons, Sigma selectors and offline OCSF and Splunk HEC-compatible exports.</p>
-  <p><strong>433 local tests passed</strong> · Python, FastAPI, React, TypeScript, PostgreSQL, Ollama, Sigma, OCSF</p>
-  <p><a href="https://github.com/Arunrajdamera/SentinelX/releases/tag/v1.0.0">v1.0.0 release</a> · <a href="https://github.com/Arunrajdamera/SentinelX/actions/workflows/checks.yml">Hosted CI</a> · <a href="https://github.com/Arunrajdamera/SentinelX/blob/v1.0.0/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/Arunrajdamera/SentinelX/blob/v1.0.0/docs/BENCHMARK_RESULTS.md">Evaluation and limitations</a></p>
-  <p><a href="https://github.com/Arunrajdamera/SentinelX"><img src="./assets/action-github.svg" width="112" alt="SentinelX repository"></a> <a href="https://github.com/Arunrajdamera/SentinelX/blob/v1.0.0/docs/DEMO_GUIDE.md"><img src="./assets/action-guide.svg" width="134" alt="SentinelX demo guide"></a></p>
+  <a href="https://github.com/Arunrajdamera/SentinelX">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 960px)" srcset="./assets/project-sentinelx-still-mobile.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-sentinelx-still.svg">
+      <source media="(max-width: 960px)" srcset="./assets/project-sentinelx-mobile.svg">
+      <img src="./assets/project-sentinelx.svg" width="100%" alt="SentinelX · AI-assisted SOC investigations">
+    </picture>
+  </a>
+  <p>Three failed logins followed by a success could mean a routine retry. SentinelX connects alerts to the original events and checks a local model’s citations. On a <a href="https://github.com/Arunrajdamera/SentinelX/blob/v2.0.0/docs/BENCHMARK_RESULTS.md">held-out synthetic set</a>, 50 of 53 intended detections were found. Only 16 of 40 proposed alert pairs belonged together.</p>
+  <p><strong><a href="https://github.com/Arunrajdamera/SentinelX/blob/v2.0.0/docs/showcase/EVIDENCE.md">437 verified local tests</a></strong> · <a href="https://github.com/Arunrajdamera/SentinelX/actions/workflows/checks.yml">Focused CI</a> · <a href="https://github.com/Arunrajdamera/SentinelX/blob/v2.0.0/docs/showcase/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/Arunrajdamera/SentinelX/blob/v2.0.0/docs/showcase/dashboard.png">Dashboard</a> · <a href="https://github.com/Arunrajdamera/SentinelX/releases/tag/v2.0.0">v2.0.0</a></p>
+  <p>
+    <a href="https://github.com/Arunrajdamera/SentinelX"><img src="./assets/action-github.svg" width="112" alt="SentinelX on GitHub"></a>
+    <a href="https://github.com/Arunrajdamera/SentinelX/blob/v2.0.0/README.md#screen-tour"><img src="./assets/action-guide.svg" width="134" alt="SentinelX demo guide"></a>
+  </p>
 </td></tr>
 </table>
 
-<sub>Both are local synthetic security laboratories, not production deployments. Live Splunk integration is untested. See the linked evaluation reports for detection, correlation and model limitations.</sub>
+<sub>704 previously verified local tests across both applications, counting overlapping runs once. Hosted CI runs selected checks. The ticket queue is local and Splunk delivery is untested.</sub>
 
 ### More projects
 
